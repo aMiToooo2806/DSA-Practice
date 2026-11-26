@@ -13,7 +13,7 @@ public class Main {
           int largest = Integer.MIN_VALUE;
           int sec_largest = Integer.MIN_VALUE;
 
-          for(int i = 1; i<nums.length; i++)
+          for(int i = 0; i<nums.length; i++)
           {
               if(nums[i] > largest) {
                   sec_largest = largest;
